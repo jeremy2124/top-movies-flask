@@ -1,0 +1,26 @@
+# Secrets
+.env
+*.env
+.cache
+token.txt
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+*.spec
+
+# Local database (created on first run)
+instance/
